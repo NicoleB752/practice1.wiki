@@ -35,5 +35,3 @@ I can insert a table of contents
 4. [Links](#-Links)
 5. [Video](#-Video)
 
-
-<iframe width="942" height="530" src="https://www.youtube.com/embed/jfKfPfyJRdk" title="lofi hip hop radio - beats to relax/study to" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
