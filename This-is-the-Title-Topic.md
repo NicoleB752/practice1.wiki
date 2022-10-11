@@ -23,5 +23,10 @@ I can insert a table of contents
 4. [Links](#-Links)
 
 ### Video
+<div align="left">
+<a href="https://youtu.be/jfKfPfyJRdk">
+<img src="https://img.youtube.com/vi/jfKfPfyJRdk/0.jpg" style="width:100%;">
+</a>
+</div>
 
-<iframe width="703" height="395" src="https://www.youtube.com/embed/jfKfPfyJRdk" title="lofi hip hop radio - beats to relax/study to" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
